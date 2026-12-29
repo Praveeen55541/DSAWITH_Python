@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T05:44:02.939Z",
+  "updatedAt": "2026-12-29T05:44:12.856Z",
   "problems": [
     {
       "frontendId": "26",
@@ -24,6 +24,26 @@
           "path": "0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.py",
           "sha": "a16899dd7de89c066d462f240ee80ffe61bd9ed0",
           "lastSyncedAt": "2026-12-29T05:44:02.939Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1920",
+      "title": "Build Array from Permutation",
+      "slug": "build-array-from-permutation",
+      "problemName": "1920-build-array-from-permutation",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/build-array-from-permutation/",
+      "folderPath": "1920-build-array-from-permutation/",
+      "readmePath": "1920-build-array-from-permutation/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "1920-build-array-from-permutation.py",
+          "path": "1920-build-array-from-permutation/1920-build-array-from-permutation.py",
+          "sha": "687ed92e06f03ff1fe03bb2439707e3345ea22ed",
+          "lastSyncedAt": "2026-12-29T05:44:12.856Z"
         }
       ]
     },
