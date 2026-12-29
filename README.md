@@ -35,3 +35,51 @@ To improve my DSA skills by solving problems regularly and learning different ap
 ---
 
 ⭐ Consistency is the key to mastering DSA!
+
+<!---LeetHub Summary Start-->
+## LeetHub Summary
+
+| Total Solved | Easy | Medium | Hard |
+| ---: | ---: | ---: | ---: |
+| 9 | 9 | 0 | 0 |
+
+## Activity
+
+| Current Streak | Best Streak | Active Days |
+| ---: | ---: | ---: |
+| 0 days | 1 days | 3 |
+
+| Date | Problems |
+| --- | ---: |
+| 2026-08-05 | 1 |
+| 2026-12-26 | 2 |
+| 2026-12-28 | 6 |
+
+## Top Tags
+
+| Tag | Problems | Coverage |
+| --- | ---: | ---: |
+| Array | 7 | 78% |
+| Simulation | 3 | 33% |
+| Hash Table | 2 | 22% |
+| String | 2 | 22% |
+| Two Pointers | 2 | 22% |
+| Math | 1 | 11% |
+| Matrix | 1 | 11% |
+| Prefix Sum | 1 | 11% |
+| Sorting | 1 | 11% |
+
+## Topics
+
+| Topic | Problems |
+| --- | ---: |
+| [Array](Topics/array/) | 7 |
+| [Hash Table](Topics/hash-table/) | 2 |
+| [Math](Topics/math/) | 1 |
+| [Matrix](Topics/matrix/) | 1 |
+| [Prefix Sum](Topics/prefix-sum/) | 1 |
+| [Simulation](Topics/simulation/) | 3 |
+| [Sorting](Topics/sorting/) | 1 |
+| [String](Topics/string/) | 2 |
+| [Two Pointers](Topics/two-pointers/) | 2 |
+<!---LeetHub Summary End-->
