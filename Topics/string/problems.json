@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-29T05:44:20.393Z",
+  "updatedAt": "2026-12-29T05:44:29.814Z",
   "problems": [
     {
       "frontendId": "344",
@@ -24,6 +24,26 @@
           "path": "0344-reverse-string/0344-reverse-string.py",
           "sha": "f3d6b0f005cea4eb3ff3b29780f95583ecb3b27a",
           "lastSyncedAt": "2026-12-29T05:44:20.393Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "412",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "problemName": "0412-fizz-buzz",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fizz-buzz/",
+      "folderPath": "0412-fizz-buzz/",
+      "readmePath": "0412-fizz-buzz/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0412-fizz-buzz.py",
+          "path": "0412-fizz-buzz/0412-fizz-buzz.py",
+          "sha": "c241dec4d97b8a5e6bfcf2bffbc01503d471baf9",
+          "lastSyncedAt": "2026-12-29T05:44:29.814Z"
         }
       ]
     }
