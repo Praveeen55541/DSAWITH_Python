@@ -41,7 +41,7 @@ To improve my DSA skills by solving problems regularly and learning different ap
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 12 | 11 | 1 | 0 |
+| 13 | 11 | 2 | 0 |
 
 ## Activity
 
@@ -54,35 +54,36 @@ To improve my DSA skills by solving problems regularly and learning different ap
 | 2026-08-05 | 1 |
 | 2026-12-26 | 2 |
 | 2026-12-28 | 6 |
-| 2026-12-31 | 3 |
+| 2026-12-31 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 9 | 75% |
-| Hash Table | 3 | 25% |
-| Simulation | 3 | 25% |
-| String | 3 | 25% |
-| Two Pointers | 3 | 25% |
+| Array | 10 | 77% |
+| Hash Table | 3 | 23% |
+| Simulation | 3 | 23% |
+| String | 3 | 23% |
+| Two Pointers | 3 | 23% |
+| Prefix Sum | 2 | 15% |
+| Sliding Window | 2 | 15% |
+| Binary Search | 1 | 8% |
 | Dynamic Programming | 1 | 8% |
 | Math | 1 | 8% |
-| Matrix | 1 | 8% |
-| Prefix Sum | 1 | 8% |
-| Sliding Window | 1 | 8% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 9 |
+| [Array](Topics/array/) | 10 |
+| [Binary Search](Topics/binary-search/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Hash Table](Topics/hash-table/) | 3 |
 | [Math](Topics/math/) | 1 |
 | [Matrix](Topics/matrix/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 1 |
+| [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Simulation](Topics/simulation/) | 3 |
-| [Sliding Window](Topics/sliding-window/) | 1 |
+| [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 1 |
 | [String](Topics/string/) | 3 |
 | [Two Pointers](Topics/two-pointers/) | 3 |
