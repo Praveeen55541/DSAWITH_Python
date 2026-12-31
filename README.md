@@ -41,39 +41,42 @@ To improve my DSA skills by solving problems regularly and learning different ap
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 9 | 9 | 0 | 0 |
+| 10 | 10 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 1 days | 3 |
+| 1 days | 1 days | 4 |
 
 | Date | Problems |
 | --- | ---: |
 | 2026-08-05 | 1 |
 | 2026-12-26 | 2 |
 | 2026-12-28 | 6 |
+| 2026-12-31 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 7 | 78% |
-| Simulation | 3 | 33% |
-| Hash Table | 2 | 22% |
-| String | 2 | 22% |
-| Two Pointers | 2 | 22% |
-| Math | 1 | 11% |
-| Matrix | 1 | 11% |
-| Prefix Sum | 1 | 11% |
-| Sorting | 1 | 11% |
+| Array | 8 | 80% |
+| Simulation | 3 | 30% |
+| Hash Table | 2 | 20% |
+| String | 2 | 20% |
+| Two Pointers | 2 | 20% |
+| Dynamic Programming | 1 | 10% |
+| Math | 1 | 10% |
+| Matrix | 1 | 10% |
+| Prefix Sum | 1 | 10% |
+| Sorting | 1 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 7 |
+| [Array](Topics/array/) | 8 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Hash Table](Topics/hash-table/) | 2 |
 | [Math](Topics/math/) | 1 |
 | [Matrix](Topics/matrix/) | 1 |
