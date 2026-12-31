@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-31T02:27:43.630Z",
+  "updatedAt": "2026-12-31T02:30:04.593Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.py",
           "sha": "e224d984185686f0f6cfbd9df64ce4d4b4470fc0",
           "lastSyncedAt": "2026-12-31T02:24:43.975Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "209",
+      "title": "Minimum Size Subarray Sum",
+      "slug": "minimum-size-subarray-sum",
+      "problemName": "0209-minimum-size-subarray-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+      "folderPath": "0209-minimum-size-subarray-sum/",
+      "readmePath": "0209-minimum-size-subarray-sum/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0209-minimum-size-subarray-sum.py",
+          "path": "0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.py",
+          "sha": "31299df0b3e7d461eb106abbf9c3ad508c601122",
+          "lastSyncedAt": "2026-12-31T02:30:04.593Z"
         }
       ]
     },
