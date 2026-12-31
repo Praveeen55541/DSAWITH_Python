@@ -41,7 +41,7 @@ To improve my DSA skills by solving problems regularly and learning different ap
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 18 | 12 | 3 | 3 |
+| 19 | 13 | 3 | 3 |
 
 ## Activity
 
@@ -54,22 +54,22 @@ To improve my DSA skills by solving problems regularly and learning different ap
 | 2026-08-05 | 1 |
 | 2026-12-26 | 2 |
 | 2026-12-28 | 6 |
-| 2026-12-31 | 9 |
+| 2026-12-31 | 10 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 14 | 78% |
-| Hash Table | 6 | 33% |
-| String | 5 | 28% |
-| Two Pointers | 4 | 22% |
-| Simulation | 3 | 17% |
-| Sliding Window | 3 | 17% |
+| Array | 14 | 74% |
+| Hash Table | 7 | 37% |
+| String | 6 | 32% |
+| Two Pointers | 4 | 21% |
+| Simulation | 3 | 16% |
+| Sliding Window | 3 | 16% |
 | Algorithm X | 2 | 11% |
 | Backtracking | 2 | 11% |
 | Binary Search | 2 | 11% |
-| Matrix | 2 | 11% |
+| Counting | 2 | 11% |
 
 ## Topics
 
@@ -79,17 +79,17 @@ To improve my DSA skills by solving problems regularly and learning different ap
 | [Array](Topics/array/) | 14 |
 | [Backtracking](Topics/backtracking/) | 2 |
 | [Binary Search](Topics/binary-search/) | 2 |
-| [Counting](Topics/counting/) | 1 |
+| [Counting](Topics/counting/) | 2 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
-| [Hash Table](Topics/hash-table/) | 6 |
+| [Hash Table](Topics/hash-table/) | 7 |
 | [Math](Topics/math/) | 1 |
 | [Matrix](Topics/matrix/) | 2 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Simulation](Topics/simulation/) | 3 |
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 1 |
-| [String](Topics/string/) | 5 |
+| [String](Topics/string/) | 6 |
 | [Two Pointers](Topics/two-pointers/) | 4 |
 <!---LeetHub Summary End-->
