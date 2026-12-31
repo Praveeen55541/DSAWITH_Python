@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-31T02:26:11.515Z",
+  "updatedAt": "2026-12-31T02:30:46.830Z",
   "problems": [
     {
       "frontendId": "3",
@@ -64,6 +64,26 @@
           "path": "0412-fizz-buzz/0412-fizz-buzz.py",
           "sha": "c241dec4d97b8a5e6bfcf2bffbc01503d471baf9",
           "lastSyncedAt": "2026-12-29T05:44:29.814Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "567",
+      "title": "Permutation in String",
+      "slug": "permutation-in-string",
+      "problemName": "0567-permutation-in-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutation-in-string/",
+      "folderPath": "0567-permutation-in-string/",
+      "readmePath": "0567-permutation-in-string/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0567-permutation-in-string.py",
+          "path": "0567-permutation-in-string/0567-permutation-in-string.py",
+          "sha": "b93539b4582c7a1821b5e1097010324d02ac0a78",
+          "lastSyncedAt": "2026-12-31T02:30:46.830Z"
         }
       ]
     }
