@@ -41,7 +41,7 @@ To improve my DSA skills by solving problems regularly and learning different ap
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 11 | 10 | 1 | 0 |
+| 12 | 11 | 1 | 0 |
 
 ## Activity
 
@@ -54,28 +54,28 @@ To improve my DSA skills by solving problems regularly and learning different ap
 | 2026-08-05 | 1 |
 | 2026-12-26 | 2 |
 | 2026-12-28 | 6 |
-| 2026-12-31 | 2 |
+| 2026-12-31 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 8 | 73% |
-| Hash Table | 3 | 27% |
-| Simulation | 3 | 27% |
-| String | 3 | 27% |
-| Two Pointers | 2 | 18% |
-| Dynamic Programming | 1 | 9% |
-| Math | 1 | 9% |
-| Matrix | 1 | 9% |
-| Prefix Sum | 1 | 9% |
-| Sliding Window | 1 | 9% |
+| Array | 9 | 75% |
+| Hash Table | 3 | 25% |
+| Simulation | 3 | 25% |
+| String | 3 | 25% |
+| Two Pointers | 3 | 25% |
+| Dynamic Programming | 1 | 8% |
+| Math | 1 | 8% |
+| Matrix | 1 | 8% |
+| Prefix Sum | 1 | 8% |
+| Sliding Window | 1 | 8% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 8 |
+| [Array](Topics/array/) | 9 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Hash Table](Topics/hash-table/) | 3 |
 | [Math](Topics/math/) | 1 |
@@ -85,5 +85,5 @@ To improve my DSA skills by solving problems regularly and learning different ap
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 1 |
 | [String](Topics/string/) | 3 |
-| [Two Pointers](Topics/two-pointers/) | 2 |
+| [Two Pointers](Topics/two-pointers/) | 3 |
 <!---LeetHub Summary End-->
