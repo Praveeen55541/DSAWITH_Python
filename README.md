@@ -41,7 +41,7 @@ To improve my DSA skills by solving problems regularly and learning different ap
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 15 | 11 | 3 | 1 |
+| 16 | 11 | 3 | 2 |
 
 ## Activity
 
@@ -54,28 +54,30 @@ To improve my DSA skills by solving problems regularly and learning different ap
 | 2026-08-05 | 1 |
 | 2026-12-26 | 2 |
 | 2026-12-28 | 6 |
-| 2026-12-31 | 6 |
+| 2026-12-31 | 7 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 11 | 73% |
-| Hash Table | 4 | 27% |
-| String | 4 | 27% |
-| Two Pointers | 4 | 27% |
-| Simulation | 3 | 20% |
-| Sliding Window | 3 | 20% |
+| Array | 12 | 75% |
+| Hash Table | 4 | 25% |
+| String | 4 | 25% |
+| Two Pointers | 4 | 25% |
+| Simulation | 3 | 19% |
+| Sliding Window | 3 | 19% |
 | Binary Search | 2 | 13% |
 | Prefix Sum | 2 | 13% |
-| Divide and Conquer | 1 | 7% |
-| Dynamic Programming | 1 | 7% |
+| Algorithm X | 1 | 6% |
+| Backtracking | 1 | 6% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 11 |
+| [Algorithm X](Topics/algorithm-x/) | 1 |
+| [Array](Topics/array/) | 12 |
+| [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
