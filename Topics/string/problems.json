@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-31T06:21:01.289Z",
+  "updatedAt": "2026-12-31T06:42:48.615Z",
   "problems": [
     {
       "frontendId": "3",
@@ -44,6 +44,26 @@
           "path": "0344-reverse-string/0344-reverse-string.py",
           "sha": "f3d6b0f005cea4eb3ff3b29780f95583ecb3b27a",
           "lastSyncedAt": "2026-12-29T05:44:20.393Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "383",
+      "title": "Ransom Note",
+      "slug": "ransom-note",
+      "problemName": "0383-ransom-note",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/ransom-note/",
+      "folderPath": "0383-ransom-note/",
+      "readmePath": "0383-ransom-note/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0383-ransom-note.java",
+          "path": "0383-ransom-note/0383-ransom-note.java",
+          "sha": "98b7b8616fd8a884cf9ca13b0b37be94e10e44ef",
+          "lastSyncedAt": "2026-12-31T06:42:48.615Z"
         }
       ]
     },
