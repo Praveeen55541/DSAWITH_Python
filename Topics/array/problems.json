@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-31T06:01:12.703Z",
+  "updatedAt": "2026-12-31T06:07:02.553Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.py",
           "sha": "a16899dd7de89c066d462f240ee80ffe61bd9ed0",
           "lastSyncedAt": "2026-12-29T05:44:02.939Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "51",
+      "title": "N-Queens",
+      "slug": "n-queens",
+      "problemName": "0051-n-queens",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/n-queens/",
+      "folderPath": "0051-n-queens/",
+      "readmePath": "0051-n-queens/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0051-n-queens.java",
+          "path": "0051-n-queens/0051-n-queens.java",
+          "sha": "9a546f238aa59eda2e0f6e992479e83d17b79e98",
+          "lastSyncedAt": "2026-12-31T06:07:02.553Z"
         }
       ]
     },
