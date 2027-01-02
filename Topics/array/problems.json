@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-31T06:41:34.806Z",
+  "updatedAt": "2027-01-02T06:13:49.390Z",
   "problems": [
     {
       "frontendId": "1",
@@ -184,6 +184,26 @@
           "path": "0283-move-zeroes/0283-move-zeroes.py",
           "sha": "a670a45471dde24ae8e0dea2213fb1b0b3a08b17",
           "lastSyncedAt": "2026-12-31T02:27:43.630Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "456",
+      "title": "132 Pattern",
+      "slug": "132-pattern",
+      "problemName": "0456-132-pattern",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/132-pattern/",
+      "folderPath": "0456-132-pattern/",
+      "readmePath": "0456-132-pattern/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0456-132-pattern.java",
+          "path": "0456-132-pattern/0456-132-pattern.java",
+          "sha": "663c9e59ffdb2e044b2db61f73ccba9dc458ec97",
+          "lastSyncedAt": "2027-01-02T06:13:49.390Z"
         }
       ]
     },
